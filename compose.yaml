@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    container_name: udatracker-app
+    restart: unless-stopped
+    ports:
+      - "3200:3200"
+    environment:
+      - FLASK_ENV=production
+      - FLASK_DEBUG=0
+    networks:
+      - udatracker_net
+
+networks:
+  udatracker_net:
+    driver: bridge
