@@ -31,6 +31,7 @@ def order_tracker(mock_storage):
 
 # ===================== add_order Tests =====================
 
+@pytest.mark.unit
 class TestAddOrder:
     """Tests for the add_order method."""
 
@@ -86,6 +87,7 @@ class TestAddOrder:
 
 # ===================== get_order_by_id Tests =====================
 
+@pytest.mark.unit
 class TestGetOrderById:
     """Tests for the get_order_by_id method."""
 
@@ -113,6 +115,7 @@ class TestGetOrderById:
 
 # ===================== update_order_status Tests =====================
 
+@pytest.mark.unit
 class TestUpdateOrderStatus:
     """Tests for the update_order_status method."""
 
@@ -145,6 +148,7 @@ class TestUpdateOrderStatus:
 
 # ===================== list_all_orders Tests =====================
 
+@pytest.mark.unit
 class TestListAllOrders:
     """Tests for the list_all_orders method."""
 
@@ -169,6 +173,7 @@ class TestListAllOrders:
 
 # ===================== list_orders_by_status Tests =====================
 
+@pytest.mark.unit
 class TestListOrdersByStatus:
     """Tests for the list_orders_by_status method."""
 
@@ -194,6 +199,7 @@ class TestListOrdersByStatus:
 
 # ===================== delete_order Tests =====================
 
+@pytest.mark.unit
 class TestDeleteOrder:
     """Tests for the delete_order method."""
 
@@ -221,6 +227,7 @@ class TestDeleteOrder:
 
 # ===================== list_orders_by_customer Tests =====================
 
+@pytest.mark.unit
 class TestListOrdersByCustomer:
     """Tests for the list_orders_by_customer method."""
 

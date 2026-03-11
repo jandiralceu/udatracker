@@ -65,8 +65,10 @@ source .venv/bin/activate
 # Install dependencies
 pip install -r backend/requirements.txt
 
-# Run all tests
-python -m pytest -v
+# Run tests (choose one)
+python -m pytest -v               # Run all tests
+python -m pytest -m unit          # Run only unit tests
+python -m pytest -m integration   # Run only integration tests
 
 # Start the development server
 python -m backend.app
